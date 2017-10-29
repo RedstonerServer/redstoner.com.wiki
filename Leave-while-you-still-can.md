@@ -1,0 +1,1 @@
+Ruby is an evil piece of trash that should be stopped at all costs. DO NOT CONTRIBUTE HERE unless you wish to sell your soul to the Devil.
